@@ -1,0 +1,10 @@
+venv/
+.venv/
+_pycache_/
+.pytest_cache/
+.idea/
+.vscode/
+*.pyc
+.env
+*.pdf
+desktop.ini
